@@ -172,3 +172,5 @@ app.get("/api/analytics/overview", h(async (_, res) => {
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`SamadhanSetu API on http://localhost:${PORT}`));
 mongoose.connect(process.env.MONGO_URI || "mongodb://127.0.0.1:27017/samadhansetu").then(() => console.log("MongoDB connected")).catch((e) => console.error("MongoDB connection failed:", e.message));
+
+//testing git
