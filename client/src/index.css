@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@layer components {
+  .card { @apply bg-white rounded-xl border border-slate-200 shadow-sm p-5; }
+  .btn { @apply inline-flex items-center justify-center rounded-lg bg-[#0B2447] px-4 py-2 text-sm font-semibold text-white hover:bg-[#19376D] disabled:opacity-50; }
+  .btn-alt { @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50; }
+  .input { @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#2F63AE]; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500; }
+}
+body { @apply bg-slate-100 text-slate-800; font-family: system-ui, sans-serif; }
